@@ -17,23 +17,9 @@ try {
 
   const userId = process.env.COMPOSIO_USER_ID || "default";
   const composio = new Composio({ apiKey });
-  // toolkits.authorize() uses a create endpoint Composio retired for managed
-  // OAuth, so find or create the GitHub auth config and request a Connect Link.
-  const authorize = async (user: string) => {
-    const existing = await composio.authConfigs.list({ toolkit: "github" });
-    const authConfigId =
-      existing.items[0]?.id ??
-      (await composio.authConfigs.create("github", {
-        type: "use_composio_managed_auth",
-        name: "GitHub Auth Config",
-      })).id;
-    return composio.connectedAccounts.link(user, authConfigId, {
-      allowMultiple: true,
-    });
-  };
   const id = await connectGitHub(
     {
-      authorize,
+      authorize: (user) => composio.toolkits.authorize(user, "github"),
       waitForConnection: (accountId, timeoutMs) =>
         composio.connectedAccounts.waitForConnection(accountId, timeoutMs),
       log: (line) => console.error(line),

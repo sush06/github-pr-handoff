@@ -7,6 +7,7 @@
   },
   "scripts": {
     "brief": "node --env-file-if-exists=.env src/cli.ts",
+    "connect": "node --env-file-if-exists=.env src/connect-cli.ts",
     "test": "node --test",
     "typecheck": "tsc --noEmit"
   },

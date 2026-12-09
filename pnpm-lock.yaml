@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@composio/core':
-        specifier: 0.33.0
-        version: 0.33.0(zod@4.6.7)
+        specifier: 0.34.0
+        version: 0.34.0(zod@4.6.7)
       zod:
         specifier: ^4.0.0
         version: 4.6.7
@@ -27,8 +27,8 @@ packages:
   '@cfworker/json-schema@4.1.8':
     resolution: {integrity: sha512-VwbbNDbsYFimYnp9xSdm37HwWj8EAomlWWdPB37wzxUF6CREMB5jXvJB2+/EwLiOVmbyotefzWekLWCwVhMM8Q==}
 
-  '@composio/client@2.1.36':
-    resolution: {integrity: sha512-wb9Z5jUvgVWmAh95RI2pzvdOLj9EjsjBttbYGsS8uhsY2n2qLXe5paeCw77lqUu7gMjMx0hUQMgytBMky7FSWA==}
+  '@composio/client@2.6.0':
+    resolution: {integrity: sha512-ZE1pKm6MDD5M4v1H97hrIMhkItP6rC8Wus0yw/Ify/kv70Oe7D7p7IA+v+x2mN2AkDlnFXI2+91m45gA00ZXlg==}
     engines: {node: '>=22'}
     peerDependencies:
       effect: '*'
@@ -36,17 +36,17 @@ packages:
       effect:
         optional: true
 
-  '@composio/core@0.33.0':
-    resolution: {integrity: sha512-XlUQ1vVDx0wCQgHDH3EH0FUwZso0pADAtUb2ge0ffcakqyoKIfeHpWVVguHQ6h88nDWXnFs+MOKEWI3GiDcCVA==}
+  '@composio/core@0.34.0':
+    resolution: {integrity: sha512-3xB3yYMqRSTjiyEhO/9fCZlIkvt6Q4k0OwkhlqjKSUg0XsJyuj7+5+THmkIXNqm/UOWUmJ8LXnsYa491NNH77Q==}
     engines: {node: '>=22.22.3'}
     peerDependencies:
-      zod: '>=3.25.76 <5'
+      zod: '>=4.1.13 <5'
 
-  '@composio/json-schema-to-zod@0.4.3':
-    resolution: {integrity: sha512-Eb2gKNPqK8+xr2IbEoHLZ3oIlQZn9BT6m/pfN+Z0yBhsWKIn8f6icG2yUbvE/dwnA++SAiW8Y/3nXlLnYCTqOQ==}
+  '@composio/json-schema-to-zod@0.5.0':
+    resolution: {integrity: sha512-X/4zFCPWV+MyDe72DNY/5F7nQ7vBrxb6l56ouaxXMgzR32em2vHJegRi5RYlGUBmsAZcKI88aJ1SvIKvCEdXJg==}
     engines: {node: '>=22.22.3'}
     peerDependencies:
-      zod: '>=3.25.76 <5'
+      zod: '>=4.1.13 <5'
 
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
@@ -60,6 +60,10 @@ packages:
 
   is-fs-case-sensitive@2.0.0:
     resolution: {integrity: sha512-JoCsyGITdYPM+pUbeMQ4IiEuQ4wjPdeWORlG7n644isewbcxiQIr+9gmF5k7UabTP/jLBRkbgydEamR7JZBKHA==}
+
+  knotkit@0.1.0:
+    resolution: {integrity: sha512-JU4EkpSHiKF0LTrkrZ/QIy1zlg0HRbmUoNeaK0TkcacI2IyDB6/v3o0RVg/HLN+7T1Vb/3ng/nqGApwtE6cyKg==}
+    engines: {node: '>=22.12.0'}
 
   openai@7.71.0:
     resolution: {integrity: sha512-kvKhj1q0VhpW+hL4ABELLvOrneaWuBQ16gtj+BvjMwz7vSWneZIwoR1Dhah/eEM7wtt9UuoiD6+BoV3tJbG8CA==}
@@ -118,11 +122,6 @@ packages:
     resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
-  zod-to-json-schema@3.25.2:
-    resolution: {integrity: sha512-O/PgfnpT1xKSDeQYSCfRI5Gy3hPf91mKVDuYLUHZJMiDFptvP41MSnWofm8dnCm0256ZNfZIM7DSzuSMAFnjHA==}
-    peerDependencies:
-      zod: ^3.25.28 || ^4
-
   zod@4.6.7:
     resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
@@ -130,21 +129,21 @@ snapshots:
 
   '@cfworker/json-schema@4.1.8': {}
 
-  '@composio/client@2.1.36': {}
+  '@composio/client@2.6.0': {}
 
-  '@composio/core@0.33.0(zod@4.6.7)':
+  '@composio/core@0.34.0(zod@4.6.7)':
     dependencies:
-      '@composio/client': 2.1.36
-      '@composio/json-schema-to-zod': 0.4.3(zod@4.6.7)
+      '@composio/client': 2.6.0
+      '@composio/json-schema-to-zod': 0.5.0(zod@4.6.7)
       '@types/json-schema': 7.0.15
       is-fs-case-sensitive: 2.0.0
+      knotkit: 0.1.0
       openai: 7.71.0(undici@7.30.5)(zod@4.6.7)
       picocolors: 1.1.1
       pusher-js: 8.6.0
       semver: 7.8.6
       undici: 7.30.5
       zod: 4.6.7
-      zod-to-json-schema: 3.25.2(zod@4.6.7)
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
       - '@smithy/hash-node'
@@ -153,7 +152,7 @@ snapshots:
       - google-auth-library
       - ws
 
-  '@composio/json-schema-to-zod@0.4.3(zod@4.6.7)':
+  '@composio/json-schema-to-zod@0.5.0(zod@4.6.7)':
     dependencies:
       '@cfworker/json-schema': 4.1.8
       dequal: 2.0.3
@@ -169,6 +168,8 @@ snapshots:
   dequal@2.0.3: {}
 
   is-fs-case-sensitive@2.0.0: {}
+
+  knotkit@0.1.0: {}
 
   openai@7.71.0(undici@7.30.5)(zod@4.6.7):
     optionalDependencies:
@@ -192,9 +193,5 @@ snapshots:
   undici-types@7.24.6: {}
 
   undici@7.30.5: {}
-
-  zod-to-json-schema@3.25.2(zod@4.6.7):
-    dependencies:
-      zod: 4.6.7
 
   zod@4.6.7: {}

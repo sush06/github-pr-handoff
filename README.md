@@ -41,15 +41,19 @@ returns 404 for a private repo, check the repo name and the connection's access.
 
 ## Example output
 
-Illustrative output from a fictional repository:
+Excerpt from `npm run --silent brief -- vercel/next.js`, run on 2026-12-08.
+Four of the ten entries are shown. Open PRs change constantly, so a new run
+will list different ones.
 
 ```markdown
-# PR handoff for acme/app
+# PR handoff for vercel/next.js
 
 Up to 10 open pull requests, most recently updated first.
 
-- [#42 Add handoff summary](https://github.com/acme/app/pull/42) (author) - Approved by reviewer
-- [#41 Update release notes](https://github.com/acme/app/pull/41) (maintainer) - Awaiting review
+- [#103033 Turbopack: properly handle nested next/dynamic imports](<https://github.com/vercel/next.js/pull/103033>) (aharelick) - Awaiting review
+- [#103030 Turbopack: hand worker threads to the request that created them](<https://github.com/vercel/next.js/pull/103030>) (lukesandberg) - Draft
+- [#102965 turbo-tasks-fs: wait only for concurrent invalidations of the same paths](<https://github.com/vercel/next.js/pull/102965>) (lukesandberg) - Approved by vercel[bot]
+- [#98678 Show React render and await timings in Request Insights](<https://github.com/vercel/next.js/pull/98678>) (DavidIlie) - Changes requested by unstubbable
 ```
 
 Run `npm test` for the mocked Composio and GitHub request tests.
